@@ -1,0 +1,910 @@
+{
+ "source": "https://www.portotago.co.nz/marine-and-shipping/shipping-schedule/cruise-ships",
+ "updated": "2026-12-11T03:34:43+00:00",
+ "visits": [
+  {
+   "vessel": "Azamara Pursuit",
+   "imo": "9210220",
+   "arrive": "2026-12-11T00:00:00+13:00",
+   "depart": "2026-12-11T20:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Fiordland",
+   "to": "Timaru",
+   "arriveKnown": false
+  },
+  {
+   "vessel": "Viking Venus",
+   "imo": "9833175",
+   "arrive": "2026-12-12T00:00:00+13:00",
+   "depart": "2026-12-12T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Napier",
+   "to": "Hobart",
+   "arriveKnown": false
+  },
+  {
+   "vessel": "Coral Adventurer",
+   "imo": "9838644",
+   "arrive": "2026-12-12T11:00:00+13:00",
+   "depart": "2026-12-12T16:30:00+13:00",
+   "berths": [
+    "T/U Berth"
+   ],
+   "from": "Akaroa",
+   "to": "Stewart Island",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Silver Moon",
+   "imo": "9838618",
+   "arrive": "2026-12-14T08:00:00+13:00",
+   "depart": "2026-12-14T17:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Akaroa",
+   "to": "Auckland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Royal Princess",
+   "imo": "9584712",
+   "arrive": "2026-12-14T09:30:00+13:00",
+   "depart": "2026-12-14T19:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Silver Moon",
+   "imo": "9838618",
+   "arrive": "2026-12-23T08:00:00+13:00",
+   "depart": "2026-12-23T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Bluff",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Azamara Pursuit",
+   "imo": "9210220",
+   "arrive": "2026-12-24T07:00:00+13:00",
+   "depart": "2026-12-24T16:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Celebrity Edge",
+   "imo": "9812705",
+   "arrive": "2026-12-26T07:30:00+13:00",
+   "depart": "2026-12-26T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Le Soleal",
+   "imo": "9641675",
+   "arrive": "2026-12-27T18:30:00+13:00",
+   "depart": "2026-12-28T19:00:00+13:00",
+   "berths": [
+    "Oil Jetty",
+    "T/U Berth"
+   ],
+   "from": "Cairns",
+   "to": "Stewart Island",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Venus",
+   "imo": "9833175",
+   "arrive": "2026-12-28T08:30:00+13:00",
+   "depart": "2026-12-28T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Hobart",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Coral Adventurer",
+   "imo": "9838644",
+   "arrive": "2026-12-30T07:00:00+13:00",
+   "depart": "2026-12-30T16:00:00+13:00",
+   "berths": [
+    "T/U Berth"
+   ],
+   "from": "Stewart Island",
+   "to": "Akaroa",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2026-12-30T09:00:00+13:00",
+   "depart": "2026-12-30T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Timaru",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Royal Princess",
+   "imo": "9584712",
+   "arrive": "2026-12-31T12:30:00+13:00",
+   "depart": "2026-12-31T20:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Grand Princess",
+   "imo": "9104005",
+   "arrive": "2027-01-01T07:00:00+13:00",
+   "depart": "2027-01-01T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Napier",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Anthem of the Seas",
+   "imo": "9656101",
+   "arrive": "2027-01-02T06:45:00+13:00",
+   "depart": "2027-01-02T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Seven Seas Explorer",
+   "imo": "9703150",
+   "arrive": "2027-01-07T08:30:00+13:00",
+   "depart": "2027-01-07T19:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Coral Adventurer",
+   "imo": "9838644",
+   "arrive": "2027-01-08T07:00:00+13:00",
+   "depart": "2027-01-08T16:30:00+13:00",
+   "berths": [
+    "Leith Berth"
+   ],
+   "from": "Lyttelton",
+   "to": "Stewart Island",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Greg Mortimer",
+   "imo": "9834648",
+   "arrive": "2027-01-08T08:00:00+13:00",
+   "depart": "2027-01-08T18:00:00+13:00",
+   "berths": [
+    "T/U Berth"
+   ],
+   "from": "Sea",
+   "to": "NZ Subantarctic",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Venus",
+   "imo": "9833175",
+   "arrive": "2027-01-09T08:30:00+13:00",
+   "depart": "2027-01-09T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Hobart",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Le Soleal",
+   "imo": "9641675",
+   "arrive": "2027-01-10T21:00:00+13:00",
+   "depart": "2027-01-11T19:00:00+13:00",
+   "berths": [
+    "Oil Jetty",
+    "T/U Berth"
+   ],
+   "from": "NZ Subantarctic",
+   "to": "Stewart Island",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Noordam",
+   "imo": "9230115",
+   "arrive": "2027-01-11T07:00:00+13:00",
+   "depart": "2027-01-11T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Azamara Pursuit",
+   "imo": "9210220",
+   "arrive": "2027-01-12T07:00:00+13:00",
+   "depart": "2027-01-12T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Celebrity Edge",
+   "imo": "9812705",
+   "arrive": "2027-01-18T07:00:00+13:00",
+   "depart": "2027-01-18T16:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Wellington",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Orion",
+   "imo": "9796250",
+   "arrive": "2027-01-19T09:00:00+13:00",
+   "depart": "2027-01-19T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Hobart",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Seven Seas Explorer",
+   "imo": "9703150",
+   "arrive": "2027-01-20T06:30:00+13:00",
+   "depart": "2027-01-20T16:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Noordam",
+   "imo": "9230115",
+   "arrive": "2027-01-23T07:00:00+13:00",
+   "depart": "2027-01-23T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Le Soleal",
+   "imo": "9641675",
+   "arrive": "2027-01-24T21:00:00+13:00",
+   "depart": "2027-01-25T19:00:00+13:00",
+   "berths": [
+    "Oil Jetty",
+    "T/U Berth"
+   ],
+   "from": "Antipodes Island",
+   "to": "Auckland Islands",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Silver Moon",
+   "imo": "9838618",
+   "arrive": "2027-01-25T08:00:00+13:00",
+   "depart": "2027-01-25T18:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Stewart Island",
+   "to": "Akaroa",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Venus",
+   "imo": "9833175",
+   "arrive": "2027-01-25T09:00:00+13:00",
+   "depart": "2027-01-25T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Hobart",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Royal Princess",
+   "imo": "9584712",
+   "arrive": "2027-01-26T09:15:00+13:00",
+   "depart": "2027-01-26T19:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Azamara Pursuit",
+   "imo": "9210220",
+   "arrive": "2027-01-28T07:00:00+13:00",
+   "depart": "2027-01-28T16:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Riviera",
+   "imo": "9438078",
+   "arrive": "2027-01-30T07:30:00+13:00",
+   "depart": "2027-01-30T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Timaru",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Orion",
+   "imo": "9796250",
+   "arrive": "2027-01-31T08:00:00+13:00",
+   "depart": "2027-01-31T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Hobart",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2027-02-01T08:30:00+13:00",
+   "depart": "2027-02-01T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Celebrity Edge",
+   "imo": "9812705",
+   "arrive": "2027-02-02T06:30:00+13:00",
+   "depart": "2027-02-02T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Asuka II",
+   "imo": "8806204",
+   "arrive": "2027-02-05T07:00:00+13:00",
+   "depart": "2027-02-05T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Silver Moon",
+   "imo": "9838618",
+   "arrive": "2027-02-06T08:00:00+13:00",
+   "depart": "2027-02-06T18:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Wellington",
+   "to": "Hobart",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Venus",
+   "imo": "9833175",
+   "arrive": "2027-02-06T08:00:00+13:00",
+   "depart": "2027-02-06T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Hobart",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Anthem of the Seas",
+   "imo": "9656101",
+   "arrive": "2027-02-08T07:00:00+13:00",
+   "depart": "2027-02-08T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Noordam",
+   "imo": "9230115",
+   "arrive": "2027-02-08T07:00:00+13:00",
+   "depart": "2027-02-08T18:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2027-02-09T06:30:00+13:00",
+   "depart": "2027-02-09T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Grand Princess",
+   "imo": "9104005",
+   "arrive": "2027-02-10T07:00:00+13:00",
+   "depart": "2027-02-10T17:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Timaru",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Celebrity Edge",
+   "imo": "9812705",
+   "arrive": "2027-02-10T07:30:00+13:00",
+   "depart": "2027-02-10T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Azamara Quest",
+   "imo": "9210218",
+   "arrive": "2027-02-12T07:30:00+13:00",
+   "depart": "2027-02-12T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Stewart Island",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Le Soleal",
+   "imo": "9641675",
+   "arrive": "2027-02-14T21:00:00+13:00",
+   "depart": "2027-02-15T19:00:00+13:00",
+   "berths": [
+    "Oil Jetty",
+    "T/U Berth"
+   ],
+   "from": "Snares Island",
+   "to": "Lautoka",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Riviera",
+   "imo": "9438078",
+   "arrive": "2027-02-15T07:30:00+13:00",
+   "depart": "2027-02-15T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Timaru",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Royal Princess",
+   "imo": "9584712",
+   "arrive": "2027-02-16T06:00:00+13:00",
+   "depart": "2027-02-16T19:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Orion",
+   "imo": "9796250",
+   "arrive": "2027-02-16T09:00:00+13:00",
+   "depart": "2027-02-16T18:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Hobart",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Grand Princess",
+   "imo": "9104005",
+   "arrive": "2027-02-20T06:30:00+13:00",
+   "depart": "2027-02-20T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Noordam",
+   "imo": "9230115",
+   "arrive": "2027-02-20T07:00:00+13:00",
+   "depart": "2027-02-20T18:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Carnival Splendor",
+   "imo": "9333163",
+   "arrive": "2027-02-21T07:00:00+13:00",
+   "depart": "2027-02-21T16:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Celebrity Edge",
+   "imo": "9812705",
+   "arrive": "2027-02-22T06:30:00+13:00",
+   "depart": "2027-02-22T16:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Napier",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Venus",
+   "imo": "9833175",
+   "arrive": "2027-02-22T09:00:00+13:00",
+   "depart": "2027-02-22T18:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Hobart",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2027-02-23T08:30:00+13:00",
+   "depart": "2027-02-23T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Riviera",
+   "imo": "9438078",
+   "arrive": "2027-02-27T07:30:00+13:00",
+   "depart": "2027-02-27T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Timaru",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Orion",
+   "imo": "9796250",
+   "arrive": "2027-02-28T08:00:00+13:00",
+   "depart": "2027-02-28T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Hobart",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Seabourn Quest",
+   "imo": "9483126",
+   "arrive": "2027-03-03T05:30:00+13:00",
+   "depart": "2027-03-03T18:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Timaru",
+   "to": "Stewart Island",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2027-03-03T06:30:00+13:00",
+   "depart": "2027-03-03T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Heritage Adventurer",
+   "imo": "9000168",
+   "arrive": "2027-03-04T08:00:00+13:00",
+   "depart": "2027-03-04T16:30:00+13:00",
+   "berths": [
+    "T/U Berth"
+   ],
+   "from": "Stewart Island",
+   "to": "Akaroa",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Viking Venus",
+   "imo": "9833175",
+   "arrive": "2027-03-06T08:00:00+13:00",
+   "depart": "2027-03-06T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Hobart",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Coral Princess",
+   "imo": "9229659",
+   "arrive": "2027-03-07T06:30:00+13:00",
+   "depart": "2027-03-07T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "SH Minerva",
+   "imo": "9895240",
+   "arrive": "2027-03-07T14:00:00+13:00",
+   "depart": "2027-03-09T13:00:00+13:00",
+   "berths": [
+    "T/U Berth"
+   ],
+   "from": "Snares Island",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Noordam",
+   "imo": "9230115",
+   "arrive": "2027-03-08T07:00:00+13:00",
+   "depart": "2027-03-08T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Crystal Serenity",
+   "imo": "9243667",
+   "arrive": "2027-03-08T07:30:00+13:00",
+   "depart": "2027-03-08T17:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "MSC Magnifica",
+   "imo": "9387085",
+   "arrive": "2027-03-09T08:00:00+13:00",
+   "depart": "2027-03-09T16:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Hanseatic Spirit",
+   "imo": "9857640",
+   "arrive": "2027-03-09T08:00:00+13:00",
+   "depart": "2027-03-09T18:00:00+13:00",
+   "berths": [
+    "Leith Berth"
+   ],
+   "from": "Stewart Island",
+   "to": "Akaroa",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Royal Princess",
+   "imo": "9584712",
+   "arrive": "2027-03-12T09:00:00+13:00",
+   "depart": "2027-03-12T19:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Celebrity Edge",
+   "imo": "9812705",
+   "arrive": "2027-03-17T07:30:00+13:00",
+   "depart": "2027-03-17T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2027-03-17T08:30:00+13:00",
+   "depart": "2027-03-17T18:00:00+13:00",
+   "berths": [
+    "C/T"
+   ],
+   "from": "Fiordland",
+   "to": "Tauranga",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Noordam",
+   "imo": "9230115",
+   "arrive": "2027-03-20T07:00:00+13:00",
+   "depart": "2027-03-20T18:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2027-03-25T06:30:00+13:00",
+   "depart": "2027-03-25T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Timaru",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Anthem of the Seas",
+   "imo": "9656101",
+   "arrive": "2027-03-31T06:00:00+13:00",
+   "depart": "2027-03-31T17:00:00+13:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Carnival Splendor",
+   "imo": "9333163",
+   "arrive": "2027-04-04T07:00:00+12:00",
+   "depart": "2027-04-04T16:00:00+12:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Lyttelton",
+   "to": "Fiordland",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2027-04-08T08:30:00+12:00",
+   "depart": "2027-04-08T18:00:00+12:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Fiordland",
+   "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Norwegian Spirit",
+   "imo": "9141065",
+   "arrive": "2027-04-16T06:30:00+12:00",
+   "depart": "2027-04-16T17:00:00+12:00",
+   "berths": [
+    "Beach Street"
+   ],
+   "from": "Sea",
+   "to": "Sea",
+   "arriveKnown": true
+  }
+ ]
+}

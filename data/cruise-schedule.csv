@@ -1,0 +1,153 @@
+Date,Vessel,IMO_No,Move,Berth,Time,FromPort,ToPort
+11 Dec 26,Azamara Pursuit,9210220,Departure,C/T,20:00,Fiordland,Timaru
+12 Dec 26,Coral Adventurer,9838644,Arrival,T/U Berth,11:00,Akaroa,Stewart Island
+12 Dec 26,Coral Adventurer,9838644,Departure,T/U Berth,16:30,Akaroa,Stewart Island
+12 Dec 26,Viking Venus,9833175,Departure,Beach Street,18:00,Napier,Hobart
+14 Dec 26,Silver Moon,9838618,Arrival,C/T,08:00,Akaroa,Auckland
+14 Dec 26,Royal Princess,9584712,Arrival,Beach Street,09:30,Lyttelton,Fiordland
+14 Dec 26,Silver Moon,9838618,Departure,C/T,17:00,Akaroa,Auckland
+14 Dec 26,Royal Princess,9584712,Departure,Beach Street,19:00,Lyttelton,Fiordland
+23 Dec 26,Silver Moon,9838618,Arrival,Beach Street,08:00,Lyttelton,Bluff
+23 Dec 26,Silver Moon,9838618,Departure,Beach Street,18:00,Lyttelton,Bluff
+24 Dec 26,Azamara Pursuit,9210220,Arrival,Beach Street,07:00,Lyttelton,Fiordland
+24 Dec 26,Azamara Pursuit,9210220,Departure,Beach Street,16:00,Lyttelton,Fiordland
+26 Dec 26,Celebrity Edge,9812705,Arrival,Beach Street,07:30,Fiordland,Lyttelton
+26 Dec 26,Celebrity Edge,9812705,Departure,Beach Street,18:00,Fiordland,Lyttelton
+27 Dec 26,Le Soleal,9641675,Arrival,Oil Jetty,18:30,Cairns,Stewart Island
+28 Dec 26,Le Soleal,9641675,Shift,T/U Berth,06:00,Cairns,Stewart Island
+28 Dec 26,Viking Venus,9833175,Arrival,Beach Street,08:30,Hobart,Lyttelton
+28 Dec 26,Viking Venus,9833175,Departure,Beach Street,18:00,Hobart,Lyttelton
+28 Dec 26,Le Soleal,9641675,Departure,T/U Berth,19:00,Cairns,Stewart Island
+30 Dec 26,Coral Adventurer,9838644,Arrival,T/U Berth,07:00,Stewart Island,Akaroa
+30 Dec 26,Norwegian Spirit,9141065,Arrival,Beach Street,09:00,Fiordland,Timaru
+30 Dec 26,Coral Adventurer,9838644,Departure,T/U Berth,16:00,Stewart Island,Akaroa
+30 Dec 26,Norwegian Spirit,9141065,Departure,Beach Street,17:00,Fiordland,Timaru
+31 Dec 26,Royal Princess,9584712,Arrival,Beach Street,12:30,Lyttelton,Fiordland
+31 Dec 26,Royal Princess,9584712,Departure,Beach Street,20:00,Lyttelton,Fiordland
+1 Jan 27,Grand Princess,9104005,Arrival,Beach Street,07:00,Napier,Fiordland
+1 Jan 27,Grand Princess,9104005,Departure,Beach Street,17:00,Napier,Fiordland
+2 Jan 27,Anthem of the Seas,9656101,Arrival,Beach Street,06:45,Lyttelton,Fiordland
+2 Jan 27,Anthem of the Seas,9656101,Departure,Beach Street,18:00,Lyttelton,Fiordland
+7 Jan 27,Seven Seas Explorer,9703150,Arrival,Beach Street,08:30,Fiordland,Lyttelton
+7 Jan 27,Seven Seas Explorer,9703150,Departure,Beach Street,19:00,Fiordland,Lyttelton
+8 Jan 27,Coral Adventurer,9838644,Arrival,Leith Berth,07:00,Lyttelton,Stewart Island
+8 Jan 27,Greg Mortimer,9834648,Arrival,T/U Berth,08:00,Sea,NZ Subantarctic
+8 Jan 27,Coral Adventurer,9838644,Departure,Leith Berth,16:30,Lyttelton,Stewart Island
+8 Jan 27,Greg Mortimer,9834648,Departure,T/U Berth,18:00,Sea,NZ Subantarctic
+9 Jan 27,Viking Venus,9833175,Arrival,Beach Street,08:30,Lyttelton,Hobart
+9 Jan 27,Viking Venus,9833175,Departure,Beach Street,18:00,Lyttelton,Hobart
+10 Jan 27,Le Soleal,9641675,Arrival,Oil Jetty,21:00,NZ Subantarctic,Stewart Island
+11 Jan 27,Le Soleal,9641675,Shift,T/U Berth,06:00,NZ Subantarctic,Stewart Island
+11 Jan 27,Noordam,9230115,Arrival,Beach Street,07:00,Fiordland,Lyttelton
+11 Jan 27,Noordam,9230115,Departure,Beach Street,18:00,Fiordland,Lyttelton
+11 Jan 27,Le Soleal,9641675,Departure,T/U Berth,19:00,NZ Subantarctic,Stewart Island
+12 Jan 27,Azamara Pursuit,9210220,Arrival,Beach Street,07:00,Fiordland,Lyttelton
+12 Jan 27,Azamara Pursuit,9210220,Departure,Beach Street,18:00,Fiordland,Lyttelton
+18 Jan 27,Celebrity Edge,9812705,Arrival,Beach Street,07:00,Fiordland,Wellington
+18 Jan 27,Celebrity Edge,9812705,Departure,Beach Street,16:00,Fiordland,Wellington
+19 Jan 27,Viking Orion,9796250,Arrival,Beach Street,09:00,Hobart,Lyttelton
+19 Jan 27,Viking Orion,9796250,Departure,Beach Street,18:00,Hobart,Lyttelton
+20 Jan 27,Seven Seas Explorer,9703150,Arrival,Beach Street,06:30,Lyttelton,Fiordland
+20 Jan 27,Seven Seas Explorer,9703150,Departure,Beach Street,16:00,Lyttelton,Fiordland
+23 Jan 27,Noordam,9230115,Arrival,Beach Street,07:00,Lyttelton,Fiordland
+23 Jan 27,Noordam,9230115,Departure,Beach Street,18:00,Lyttelton,Fiordland
+24 Jan 27,Le Soleal,9641675,Arrival,Oil Jetty,21:00,Antipodes Island,Auckland Islands
+25 Jan 27,Le Soleal,9641675,Shift,T/U Berth,06:00,Antipodes Island,Auckland Islands
+25 Jan 27,Silver Moon,9838618,Arrival,C/T,08:00,Stewart Island,Akaroa
+25 Jan 27,Viking Venus,9833175,Arrival,Beach Street,09:00,Hobart,Lyttelton
+25 Jan 27,Silver Moon,9838618,Departure,C/T,18:00,Stewart Island,Akaroa
+25 Jan 27,Viking Venus,9833175,Departure,Beach Street,18:00,Hobart,Lyttelton
+25 Jan 27,Le Soleal,9641675,Departure,T/U Berth,19:00,Antipodes Island,Auckland Islands
+26 Jan 27,Royal Princess,9584712,Arrival,Beach Street,09:15,Lyttelton,Fiordland
+26 Jan 27,Royal Princess,9584712,Departure,Beach Street,19:00,Lyttelton,Fiordland
+28 Jan 27,Azamara Pursuit,9210220,Arrival,Beach Street,07:00,Lyttelton,Fiordland
+28 Jan 27,Azamara Pursuit,9210220,Departure,Beach Street,16:00,Lyttelton,Fiordland
+30 Jan 27,Riviera,9438078,Arrival,Beach Street,07:30,Timaru,Fiordland
+30 Jan 27,Riviera,9438078,Departure,Beach Street,17:00,Timaru,Fiordland
+31 Jan 27,Viking Orion,9796250,Arrival,Beach Street,08:00,Lyttelton,Hobart
+31 Jan 27,Viking Orion,9796250,Departure,Beach Street,18:00,Lyttelton,Hobart
+1 Feb 27,Norwegian Spirit,9141065,Arrival,Beach Street,08:30,Fiordland,Lyttelton
+1 Feb 27,Norwegian Spirit,9141065,Departure,Beach Street,18:00,Fiordland,Lyttelton
+2 Feb 27,Celebrity Edge,9812705,Arrival,Beach Street,06:30,Lyttelton,Fiordland
+2 Feb 27,Celebrity Edge,9812705,Departure,Beach Street,17:00,Lyttelton,Fiordland
+5 Feb 27,Asuka II,8806204,Arrival,Beach Street,07:00,Fiordland,Lyttelton
+5 Feb 27,Asuka II,8806204,Departure,Beach Street,17:00,Fiordland,Lyttelton
+6 Feb 27,Silver Moon,9838618,Arrival,C/T,08:00,Wellington,Hobart
+6 Feb 27,Viking Venus,9833175,Arrival,Beach Street,08:00,Lyttelton,Hobart
+6 Feb 27,Silver Moon,9838618,Departure,C/T,18:00,Wellington,Hobart
+6 Feb 27,Viking Venus,9833175,Departure,Beach Street,18:00,Lyttelton,Hobart
+8 Feb 27,Anthem of the Seas,9656101,Arrival,Beach Street,07:00,Lyttelton,Fiordland
+8 Feb 27,Noordam,9230115,Arrival,C/T,07:00,Fiordland,Lyttelton
+8 Feb 27,Anthem of the Seas,9656101,Departure,Beach Street,18:00,Lyttelton,Fiordland
+8 Feb 27,Noordam,9230115,Departure,C/T,18:00,Fiordland,Lyttelton
+9 Feb 27,Norwegian Spirit,9141065,Arrival,Beach Street,06:30,Lyttelton,Fiordland
+9 Feb 27,Norwegian Spirit,9141065,Departure,Beach Street,17:00,Lyttelton,Fiordland
+10 Feb 27,Grand Princess,9104005,Arrival,C/T,07:00,Timaru,Fiordland
+10 Feb 27,Celebrity Edge,9812705,Arrival,Beach Street,07:30,Fiordland,Lyttelton
+10 Feb 27,Grand Princess,9104005,Departure,C/T,17:00,Timaru,Fiordland
+10 Feb 27,Celebrity Edge,9812705,Departure,Beach Street,18:00,Fiordland,Lyttelton
+12 Feb 27,Azamara Quest,9210218,Arrival,Beach Street,07:30,Lyttelton,Stewart Island
+12 Feb 27,Azamara Quest,9210218,Departure,Beach Street,18:00,Lyttelton,Stewart Island
+14 Feb 27,Le Soleal,9641675,Arrival,Oil Jetty,21:00,Snares Island,Lautoka
+15 Feb 27,Le Soleal,9641675,Shift,T/U Berth,06:00,Snares Island,Lautoka
+15 Feb 27,Riviera,9438078,Arrival,Beach Street,07:30,Fiordland,Timaru
+15 Feb 27,Riviera,9438078,Departure,Beach Street,17:00,Fiordland,Timaru
+15 Feb 27,Le Soleal,9641675,Departure,T/U Berth,19:00,Snares Island,Lautoka
+16 Feb 27,Royal Princess,9584712,Arrival,Beach Street,06:00,Lyttelton,Fiordland
+16 Feb 27,Viking Orion,9796250,Arrival,C/T,09:00,Hobart,Lyttelton
+16 Feb 27,Viking Orion,9796250,Departure,C/T,18:00,Hobart,Lyttelton
+16 Feb 27,Royal Princess,9584712,Departure,Beach Street,19:00,Lyttelton,Fiordland
+20 Feb 27,Grand Princess,9104005,Arrival,Beach Street,06:30,Fiordland,Lyttelton
+20 Feb 27,Noordam,9230115,Arrival,C/T,07:00,Lyttelton,Fiordland
+20 Feb 27,Grand Princess,9104005,Departure,Beach Street,17:00,Fiordland,Lyttelton
+20 Feb 27,Noordam,9230115,Departure,C/T,18:00,Lyttelton,Fiordland
+21 Feb 27,Carnival Splendor,9333163,Arrival,Beach Street,07:00,Lyttelton,Fiordland
+21 Feb 27,Carnival Splendor,9333163,Departure,Beach Street,16:00,Lyttelton,Fiordland
+22 Feb 27,Celebrity Edge,9812705,Arrival,Beach Street,06:30,Fiordland,Napier
+22 Feb 27,Viking Venus,9833175,Arrival,C/T,09:00,Hobart,Lyttelton
+22 Feb 27,Celebrity Edge,9812705,Departure,Beach Street,16:00,Fiordland,Napier
+22 Feb 27,Viking Venus,9833175,Departure,C/T,18:00,Hobart,Lyttelton
+23 Feb 27,Norwegian Spirit,9141065,Arrival,Beach Street,08:30,Fiordland,Lyttelton
+23 Feb 27,Norwegian Spirit,9141065,Departure,Beach Street,18:00,Fiordland,Lyttelton
+27 Feb 27,Riviera,9438078,Arrival,Beach Street,07:30,Timaru,Fiordland
+27 Feb 27,Riviera,9438078,Departure,Beach Street,17:00,Timaru,Fiordland
+28 Feb 27,Viking Orion,9796250,Arrival,Beach Street,08:00,Lyttelton,Hobart
+28 Feb 27,Viking Orion,9796250,Departure,Beach Street,18:00,Lyttelton,Hobart
+3 Mar 27,Seabourn Quest,9483126,Arrival,C/T,05:30,Timaru,Stewart Island
+3 Mar 27,Norwegian Spirit,9141065,Arrival,Beach Street,06:30,Lyttelton,Fiordland
+3 Mar 27,Norwegian Spirit,9141065,Departure,Beach Street,17:00,Lyttelton,Fiordland
+3 Mar 27,Seabourn Quest,9483126,Departure,C/T,18:00,Timaru,Stewart Island
+4 Mar 27,Heritage Adventurer,9000168,Arrival,T/U Berth,08:00,Stewart Island,Akaroa
+4 Mar 27,Heritage Adventurer,9000168,Departure,T/U Berth,16:30,Stewart Island,Akaroa
+6 Mar 27,Viking Venus,9833175,Arrival,Beach Street,08:00,Lyttelton,Hobart
+6 Mar 27,Viking Venus,9833175,Departure,Beach Street,18:00,Lyttelton,Hobart
+7 Mar 27,Coral Princess,9229659,Arrival,Beach Street,06:30,Lyttelton,Fiordland
+7 Mar 27,SH Minerva,9895240,Arrival,T/U Berth,14:00,Snares Island,Fiordland
+7 Mar 27,Coral Princess,9229659,Departure,Beach Street,17:00,Lyttelton,Fiordland
+8 Mar 27,Noordam,9230115,Arrival,Beach Street,07:00,Fiordland,Lyttelton
+8 Mar 27,Crystal Serenity,9243667,Arrival,C/T,07:30,Lyttelton,Fiordland
+8 Mar 27,Crystal Serenity,9243667,Departure,C/T,17:00,Lyttelton,Fiordland
+8 Mar 27,Noordam,9230115,Departure,Beach Street,18:00,Fiordland,Lyttelton
+9 Mar 27,Hanseatic Spirit,9857640,Arrival,Leith Berth,08:00,Stewart Island,Akaroa
+9 Mar 27,MSC Magnifica,9387085,Arrival,Beach Street,08:00,Lyttelton,Fiordland
+9 Mar 27,SH Minerva,9895240,Departure,T/U Berth,13:00,Snares Island,Fiordland
+9 Mar 27,MSC Magnifica,9387085,Departure,Beach Street,16:00,Lyttelton,Fiordland
+9 Mar 27,Hanseatic Spirit,9857640,Departure,Leith Berth,18:00,Stewart Island,Akaroa
+12 Mar 27,Royal Princess,9584712,Arrival,Beach Street,09:00,Lyttelton,Fiordland
+12 Mar 27,Royal Princess,9584712,Departure,Beach Street,19:00,Lyttelton,Fiordland
+17 Mar 27,Celebrity Edge,9812705,Arrival,Beach Street,07:30,Fiordland,Lyttelton
+17 Mar 27,Norwegian Spirit,9141065,Arrival,C/T,08:30,Fiordland,Tauranga
+17 Mar 27,Celebrity Edge,9812705,Departure,Beach Street,18:00,Fiordland,Lyttelton
+17 Mar 27,Norwegian Spirit,9141065,Departure,C/T,18:00,Fiordland,Tauranga
+20 Mar 27,Noordam,9230115,Arrival,Beach Street,07:00,Lyttelton,Fiordland
+20 Mar 27,Noordam,9230115,Departure,Beach Street,18:00,Lyttelton,Fiordland
+25 Mar 27,Norwegian Spirit,9141065,Arrival,Beach Street,06:30,Timaru,Fiordland
+25 Mar 27,Norwegian Spirit,9141065,Departure,Beach Street,17:00,Timaru,Fiordland
+31 Mar 27,Anthem of the Seas,9656101,Arrival,Beach Street,06:00,Fiordland,Lyttelton
+31 Mar 27,Anthem of the Seas,9656101,Departure,Beach Street,17:00,Fiordland,Lyttelton
+4 Apr 27,Carnival Splendor,9333163,Arrival,Beach Street,07:00,Lyttelton,Fiordland
+4 Apr 27,Carnival Splendor,9333163,Departure,Beach Street,16:00,Lyttelton,Fiordland
+8 Apr 27,Norwegian Spirit,9141065,Arrival,Beach Street,08:30,Fiordland,Lyttelton
+8 Apr 27,Norwegian Spirit,9141065,Departure,Beach Street,18:00,Fiordland,Lyttelton
+16 Apr 27,Norwegian Spirit,9141065,Arrival,Beach Street,06:30,Sea,Sea
+16 Apr 27,Norwegian Spirit,9141065,Departure,Beach Street,17:00,Sea,Sea

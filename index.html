@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is there a cruise ship in Dunedin?</title>
+<meta name="description" content="Yes or no: is there a cruise ship in port at Dunedin / Port Chalmers today? Plus a heads-up for the coming week. Data from Port Otago.">
+<meta name="theme-color" content="#0f2a33">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚢</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f2a33; --ink: #f3efe6; --muted: #a9bcbf; --line: rgba(243,239,230,.14);
+    --accent: #7fd1c1; --warn: #ffb35c; --card: rgba(255,255,255,.04);
+  }
+  body.yes   { --bg: #8a2c14; --accent: #ffd27a; --muted: #f1c6b4; --card: rgba(0,0,0,.12); }
+  body.later { --bg: #5a3a12; --accent: #ffd27a; --muted: #e8cfa8; --card: rgba(0,0,0,.12); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font: 17px/1.5 "Bricolage Grotesque", system-ui, -apple-system, Segoe UI, sans-serif;
+    transition: background .4s ease;
+    min-height: 100vh;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 6vh 22px 40px; }
+  .q { font-size: clamp(16px, 2.6vw, 20px); color: var(--muted); margin: 0; letter-spacing: .01em; }
+  .answer {
+    font-weight: 800; line-height: .82; letter-spacing: -.04em;
+    font-size: clamp(120px, 34vw, 280px); margin: .08em 0 .12em -.05em;
+  }
+  .detail { font-size: clamp(19px, 3.4vw, 26px); line-height: 1.3; margin: 0 0 8px; max-width: 32ch; }
+  .detail b { color: var(--accent); font-weight: 600; }
+  .sub { color: var(--muted); margin: 0; }
+  .waves { display:block; width:100%; height:24px; margin: 44px 0 28px; color: var(--line); }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); font-weight: 600; margin: 0 0 14px; }
+  ol.days { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .day { display: grid; grid-template-columns: 112px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .day .when { font-weight: 600; }
+  .day .when small { display:block; color: var(--muted); font-weight: 400; font-size: 14px; }
+  .day.clear .ships { color: var(--muted); }
+  .ship { margin: 0 0 6px; }
+  .ship:last-child { margin: 0; }
+  .ship .name { font-weight: 600; }
+  .ship .meta { color: var(--muted); font-size: 15px; }
+  .flag { display:inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+          background: var(--warn); color: #2b1600; border-radius: 4px; padding: 1px 7px; margin-left: 6px; vertical-align: 2px; }
+  .heads { background: var(--card); border-left: 3px solid var(--warn); padding: 12px 16px; margin: 0 0 22px; border-radius: 0 6px 6px 0; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+  footer a { color: inherit; }
+  @media (max-width: 480px) { .day { grid-template-columns: 1fr; gap: 4px; } }
+  @media (prefers-reduced-motion: reduce) { body { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="q">Is there a cruise ship in Dunedin today?</p>
+  <div class="answer" id="answer" aria-live="polite">…</div>
+  <p class="detail" id="detail">Checking the port schedule.</p>
+  <p class="sub" id="sub"></p>
+
+  <svg class="waves" viewBox="0 0 760 24" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 12 Q 23.75 0 47.5 12 T 95 12 T 142.5 12 T 190 12 T 237.5 12 T 285 12 T 332.5 12 T 380 12 T 427.5 12 T 475 12 T 522.5 12 T 570 12 T 617.5 12 T 665 12 T 712.5 12 T 760 12" fill="none" stroke="currentColor" stroke-width="2"/>
+  </svg>
+
+  <section>
+    <h2>The next 7 days</h2>
+    <div id="heads"></div>
+    <ol class="days" id="days"></ol>
+  </section>
+
+  <footer id="foot">
+    Schedule from <a href="https://www.portotago.co.nz/marine-and-shipping/shipping-schedule/cruise-ships">Port Otago</a>. Ships berth at Port Chalmers and in the upper harbour. Times change, so check with the port if it matters.
+  </footer>
+</main>
+
+<script>
+const TZ = "Pacific/Auckland";
+const params = new URLSearchParams(location.search);
+// ?now=2026-12-14T10:00 lets you preview any moment (NZ time assumed if no offset).
+const NOW = params.get("now") ? new Date(/[zZ]|[+-]\d\d:?\d\d$/.test(params.get("now")) ? params.get("now") : params.get("now") + "+13:00") : new Date();
+
+const dayKey  = d => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+const fmtTime = d => new Intl.DateTimeFormat("en-NZ", { timeZone: TZ, hour: "numeric", minute: "2-digit", hour12: true }).format(d).replace(/\s/g, "").toLowerCase();
+const fmtDay  = d => new Intl.DateTimeFormat("en-NZ", { timeZone: TZ, weekday: "short" }).format(d);
+const fmtDate = d => new Intl.DateTimeFormat("en-NZ", { timeZone: TZ, day: "numeric", month: "short" }).format(d);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+
+function berthText(v) {
+  return v.berths.length ? v.berths.join(" → ") : "";
+}
+
+function shipLine(v, key) {
+  const a = v.arrive, d = v.depart;
+  const aKey = dayKey(a), dKey = d ? dayKey(d) : null;
+  let t;
+  if (!v.arriveKnown && aKey === key) t = d ? `in port, leaves ${fmtTime(d)}` : "in port";
+  else if (aKey === key && dKey === key) t = `${fmtTime(a)} – ${fmtTime(d)}`;
+  else if (aKey === key) t = `arrives ${fmtTime(a)}, stays overnight`;
+  else if (dKey === key) t = `alongside, leaves ${fmtTime(d)}`;
+  else t = "alongside all day";
+  const berth = berthText(v);
+  return `<p class="ship"><span class="name">${esc(v.vessel)}</span><br>
+    <span class="meta">${t}${berth ? " · " + esc(berth) : ""}${v.from ? ` · from ${esc(v.from)}` : ""}${v.to ? ` to ${esc(v.to)}` : ""}</span></p>`;
+}
+
+function render(data) {
+  const visits = data.visits.map(v => ({
+    ...v,
+    arrive: new Date(v.arrive),
+    depart: v.depart ? new Date(v.depart) : null,
+  }));
+  const end = v => v.depart || new Date(v.arrive.getTime() + 24 * 3600e3);
+
+  const todayKey = dayKey(NOW);
+  const nowIn   = visits.filter(v => v.arrive <= NOW && NOW < end(v));
+  const today   = visits.filter(v => dayKey(v.arrive) <= todayKey && dayKey(end(v)) >= todayKey);
+  const laterToday = today.filter(v => v.arrive > NOW);
+  const goneToday  = today.filter(v => end(v) <= NOW);
+
+  const $ = id => document.getElementById(id);
+  let cls, answer, detail, sub = "";
+
+  if (nowIn.length) {
+    cls = "yes"; answer = "YES.";
+    detail = nowIn.length === 1
+      ? `<b>${esc(nowIn[0].vessel)}</b> is in port${nowIn[0].depart ? ` until ${fmtTime(nowIn[0].depart)}${dayKey(nowIn[0].depart) !== todayKey ? " " + fmtDay(nowIn[0].depart) : ""}` : ""}.`
+      : `<b>${nowIn.length} ships</b> are in port: ${nowIn.map(v => esc(v.vessel)).join(" and ")}.`;
+    if (laterToday.length) sub = `${laterToday.map(v => esc(v.vessel)).join(", ")} also due later today.`;
+  } else if (laterToday.length) {
+    cls = "later"; answer = "SOON.";
+    const n = laterToday[0];
+    detail = `Not yet, but <b>${esc(n.vessel)}</b> arrives at ${fmtTime(n.arrive)} today.`;
+    if (laterToday.length > 1) sub = `${plural(laterToday.length, "ship")} due today.`;
+  } else {
+    cls = "no"; answer = "NO.";
+    if (goneToday.length) detail = `${goneToday.map(v => esc(v.vessel)).join(" and ")} left earlier today. The harbour's clear.`;
+    else detail = "No cruise ships in port today.";
+    const next = visits.find(v => v.arrive > NOW);
+    if (next) {
+      const days = Math.round((new Date(dayKey(next.arrive)) - new Date(todayKey)) / 864e5);
+      const when = days === 1 ? "tomorrow" : `${fmtDay(next.arrive)} ${fmtDate(next.arrive)}`;
+      sub = `Next up: ${esc(next.vessel)}, ${when} at ${fmtTime(next.arrive)}.`;
+    } else {
+      sub = "Nothing else on the schedule right now.";
+    }
+  }
+
+  document.body.className = cls;
+  $("answer").textContent = answer;
+  $("detail").innerHTML = detail;
+  $("sub").innerHTML = sub;
+  document.title = `${answer.replace(".", "")} — Is there a cruise ship in Dunedin?`;
+
+  // Next 7 days (starting tomorrow).
+  const rows = [], busy = [];
+  for (let i = 1; i <= 7; i++) {
+    const d = new Date(NOW.getTime() + i * 864e5);
+    const key = dayKey(d);
+    const ships = visits.filter(v => dayKey(v.arrive) <= key && dayKey(end(v)) >= key);
+    if (ships.length >= 2) busy.push(`${fmtDay(d)} (${ships.length})`);
+    const label = i === 1 ? "Tomorrow" : fmtDay(d);
+    rows.push(`<li class="day ${ships.length ? "" : "clear"}">
+      <div class="when">${label}${ships.length >= 2 ? '<span class="flag">busy</span>' : ""}<small>${fmtDate(d)}</small></div>
+      <div class="ships">${ships.length ? ships.map(v => shipLine(v, key)).join("") : "No ships"}</div>
+    </li>`);
+  }
+  $("days").innerHTML = rows.join("");
+
+  const shipDays = rows.filter(r => !r.includes('class="day clear')).length;
+  let heads = "";
+  if (busy.length) heads = `<strong>Heads up:</strong> two or more ships in on ${busy.join(", ")}. Expect busier roads to Port Chalmers and a crowded Octagon.`;
+  else if (shipDays) heads = `<strong>Heads up:</strong> ships in on ${shipDays} of the next 7 days.`;
+  $("heads").innerHTML = heads ? `<p class="heads">${heads}</p>` : "";
+
+  const upd = new Date(data.updated);
+  $("foot").insertAdjacentHTML("beforeend",
+    ` Last checked ${fmtDate(upd)} at ${fmtTime(upd)}.`);
+}
+
+fetch("schedule.json", { cache: "no-cache" })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(render)
+  .catch(() => {
+    document.getElementById("answer").textContent = "?";
+    document.getElementById("detail").textContent = "Couldn't load the schedule. Try again shortly.";
+  });
+</script>
+</body>
+</html>
