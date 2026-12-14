@@ -1,66 +1,18 @@
 {
  "source": "https://www.portotago.co.nz/marine-and-shipping/shipping-schedule/cruise-ships",
- "updated": "2026-12-11T03:34:43+00:00",
+ "updated": "2026-12-14T05:09:04+00:00",
  "visits": [
-  {
-   "vessel": "Azamara Pursuit",
-   "imo": "9210220",
-   "arrive": "2026-12-11T00:00:00+13:00",
-   "depart": "2026-12-11T20:00:00+13:00",
-   "berths": [
-    "C/T"
-   ],
-   "from": "Fiordland",
-   "to": "Timaru",
-   "arriveKnown": false
-  },
-  {
-   "vessel": "Viking Venus",
-   "imo": "9833175",
-   "arrive": "2026-12-12T00:00:00+13:00",
-   "depart": "2026-12-12T18:00:00+13:00",
-   "berths": [
-    "Beach Street"
-   ],
-   "from": "Napier",
-   "to": "Hobart",
-   "arriveKnown": false
-  },
-  {
-   "vessel": "Coral Adventurer",
-   "imo": "9838644",
-   "arrive": "2026-12-12T11:00:00+13:00",
-   "depart": "2026-12-12T16:30:00+13:00",
-   "berths": [
-    "T/U Berth"
-   ],
-   "from": "Akaroa",
-   "to": "Stewart Island",
-   "arriveKnown": true
-  },
-  {
-   "vessel": "Silver Moon",
-   "imo": "9838618",
-   "arrive": "2026-12-14T08:00:00+13:00",
-   "depart": "2026-12-14T17:00:00+13:00",
-   "berths": [
-    "C/T"
-   ],
-   "from": "Akaroa",
-   "to": "Auckland",
-   "arriveKnown": true
-  },
   {
    "vessel": "Royal Princess",
    "imo": "9584712",
-   "arrive": "2026-12-14T09:30:00+13:00",
+   "arrive": "2026-12-14T00:00:00+13:00",
    "depart": "2026-12-14T19:00:00+13:00",
    "berths": [
     "Beach Street"
    ],
    "from": "Lyttelton",
    "to": "Fiordland",
-   "arriveKnown": true
+   "arriveKnown": false
   },
   {
    "vessel": "Silver Moon",
@@ -114,7 +66,7 @@
   {
    "vessel": "Viking Venus",
    "imo": "9833175",
-   "arrive": "2026-12-28T08:30:00+13:00",
+   "arrive": "2026-12-28T09:00:00+13:00",
    "depart": "2026-12-28T18:00:00+13:00",
    "berths": [
     "Beach Street"
