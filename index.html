@@ -48,6 +48,35 @@
   .flag { display:inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
           background: var(--warn); color: #2b1600; border-radius: 4px; padding: 1px 7px; margin-left: 6px; vertical-align: 2px; }
   .heads { background: var(--card); border-left: 3px solid var(--warn); padding: 12px 16px; margin: 0 0 22px; border-radius: 0 6px 6px 0; }
+  a.vessel { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a.vessel:hover { text-decoration-color: currentColor; }
+
+  /* Day timeline */
+  .tl { margin: 10px 0 2px; }
+  .tl.big { margin: 34px 0 0; }
+  .tl-track { position: relative; border-bottom: 1px solid var(--line); }
+  .tl-row { position: relative; height: 22px; }
+  .tl.big .tl-row { height: 30px; }
+  .tl-row + .tl-row { margin-top: 4px; }
+  .tl-port, .tl-crowd { position: absolute; top: 0; bottom: 0; border-radius: 4px; }
+  .tl-port { border: 1.5px solid var(--accent); opacity: .55; }
+  .tl-crowd { background: var(--accent); top: 5px; bottom: 5px; border-radius: 3px; }
+  .tl.big .tl-crowd { top: 7px; bottom: 7px; }
+  .tl-label { position: absolute; top: 50%; transform: translateY(-50%); font-size: 12px; white-space: nowrap; color: var(--ink); padding: 0 6px; }
+  .tl.big .tl-label { font-size: 13px; }
+  .tl-label.inside { color: var(--bg); font-weight: 600; }
+  .tl-now { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); border-radius: 1px; }
+  .tl-now::before { content: "now"; position: absolute; top: -16px; left: 50%; transform: translateX(-50%); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
+  .tl-grid { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--line); }
+  .tl-axis { position: relative; height: 18px; font-size: 11px; color: var(--muted); }
+  .tl-axis span { position: absolute; transform: translateX(-50%); top: 3px; }
+  .tl-clear { font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+  .tl-clear b { color: var(--ink); font-weight: 600; }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin: 0 0 14px; }
+  .legend i { display: inline-block; width: 22px; height: 10px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }
+  .legend .k-port { border: 1.5px solid var(--accent); opacity: .7; }
+  .legend .k-crowd { background: var(--accent); }
+
   footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
   footer a { color: inherit; }
   @media (max-width: 480px) { .day { grid-template-columns: 1fr; gap: 4px; } }
@@ -60,6 +89,7 @@
   <div class="answer" id="answer" aria-live="polite">…</div>
   <p class="detail" id="detail">Checking the port schedule.</p>
   <p class="sub" id="sub"></p>
+  <div id="today"></div>
 
   <svg class="waves" viewBox="0 0 760 24" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 12 Q 23.75 0 47.5 12 T 95 12 T 142.5 12 T 190 12 T 237.5 12 T 285 12 T 332.5 12 T 380 12 T 427.5 12 T 475 12 T 522.5 12 T 570 12 T 617.5 12 T 665 12 T 712.5 12 T 760 12" fill="none" stroke="currentColor" stroke-width="2"/>
@@ -68,11 +98,12 @@
   <section>
     <h2>The next 7 days</h2>
     <div id="heads"></div>
+    <p class="legend"><span><i class="k-port"></i>Ship in port</span><span><i class="k-crowd"></i>Passengers likely ashore</span></p>
     <ol class="days" id="days"></ol>
   </section>
 
   <footer id="foot">
-    Schedule from <a href="https://www.portotago.co.nz/marine-and-shipping/shipping-schedule/cruise-ships">Port Otago</a>. Ships berth at Port Chalmers and in the upper harbour. Times change, so check with the port if it matters.
+    Schedule from <a href="https://www.portotago.co.nz/marine-and-shipping/shipping-schedule/cruise-ships">Port Otago</a>. Ships berth at Port Chalmers and in the upper harbour. "Passengers ashore" is a rough guess: from about 30 minutes after a ship docks until about an hour before it sails, when people head back aboard. Times change, so check with the port if it matters.
   </footer>
 </main>
 
@@ -89,6 +120,80 @@ const fmtDate = d => new Intl.DateTimeFormat("en-NZ", { timeZone: TZ, day: "nume
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 
+const vesselLink = v => v.imo
+  ? `<a class="vessel" href="https://www.vesselfinder.com/vessels/details/${encodeURIComponent(v.imo)}" target="_blank" rel="noopener" title="Track ${esc(v.vessel)} on VesselFinder">${esc(v.vessel)}</a>`
+  : esc(v.vessel);
+const minsOf = d => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+    .formatToParts(d).map(x => [x.type, x.value]));
+  return (+p.hour) * 60 + (+p.minute);
+};
+
+// Passengers are roughly ashore from ~30 min after docking until ~1 hour before sailing.
+const ASHORE_AFTER = 30, ABOARD_BEFORE = 60;
+function crowdOf(v) {
+  const s = new Date(v.arrive.getTime() + (v.arriveKnown ? ASHORE_AFTER : 0) * 6e4);
+  const e = v.depart ? new Date(v.depart.getTime() - ABOARD_BEFORE * 6e4) : null;
+  return e && e <= s ? null : { s, e };
+}
+
+// Day graph: 5am to 11pm.
+const T0 = 5 * 60, T1 = 23 * 60;
+const pct = m => ((Math.min(Math.max(m, T0), T1) - T0) / (T1 - T0)) * 100;
+function onDay(t, key, endOfSpan) {
+  if (!t) return endOfSpan ? 1440 : 0;
+  const k = dayKey(t);
+  return k < key ? 0 : k > key ? 1440 : minsOf(t);
+}
+
+function timeline(ships, key, { big = false, now = null } = {}) {
+  if (!ships.length) return "";
+  const ticks = [6, 9, 12, 15, 18, 21];
+  const tickLabel = h => (h === 12 ? "12pm" : h > 12 ? `${h - 12}pm` : `${h}am`);
+  let clearAt = -1, overnight = false;
+  const rows = ships.map(v => {
+    const a = onDay(v.arrive, key, false), d = onDay(v.depart, key, true);
+    const c = crowdOf(v);
+    let crowd = "", cL = null, cW = 0;
+    if (c) {
+      const cs = onDay(c.s, key, false), ce = onDay(c.e, key, true);
+      if (ce > cs) {
+        cL = pct(cs); cW = pct(ce) - pct(cs);
+        crowd = `<div class="tl-crowd" style="left:${pct(cs)}%;width:${pct(ce) - pct(cs)}%"></div>`;
+        if (ce >= 1440) overnight = true; else clearAt = Math.max(clearAt, ce);
+      }
+    }
+    const L = pct(a), W = pct(d) - pct(a);
+    const label = cW > 30
+      ? `<span class="tl-label inside" style="left:${cL}%">${esc(v.vessel)}</span>`
+      : L + W > 62
+        ? `<span class="tl-label" style="right:${100 - L}%">${esc(v.vessel)}</span>`
+        : `<span class="tl-label" style="left:${L + W}%">${esc(v.vessel)}</span>`;
+    return `<div class="tl-row"><div class="tl-port" style="left:${L}%;width:${W}%"></div>${crowd}${label}</div>`;
+  }).join("");
+
+  const grid = ticks.map(h => `<div class="tl-grid" style="left:${pct(h * 60)}%"></div>`).join("");
+  const nowM = now && dayKey(now) === key ? minsOf(now) : null;
+  const nowLine = nowM !== null && nowM >= T0 && nowM <= T1 ? `<div class="tl-now" style="left:${pct(nowM)}%"></div>` : "";
+  const axis = ticks.map(h => `<span style="left:${pct(h * 60)}%">${tickLabel(h)}</span>`).join("");
+
+  const hm = m => {
+    const h = Math.floor(m / 60), mm = String(m % 60).padStart(2, "0");
+    return `${((h + 11) % 12) + 1}:${mm}${h >= 12 ? "pm" : "am"}`;
+  };
+  let clear;
+  if (overnight) clear = `Passengers may be around overnight.`;
+  else if (clearAt >= 0 && nowM !== null && nowM >= clearAt) clear = `<b>Town's clear again</b> — passengers back aboard since about ${hm(clearAt)}.`;
+  else if (clearAt >= 0) clear = `<b>Town clear again from about ${hm(clearAt)}.</b>`;
+  else clear = "";
+
+  return `<div class="tl${big ? " big" : ""}" role="img" aria-label="Timeline of ships in port${clear ? ". " + clear.replace(/<[^>]+>/g, "") : ""}">
+    <div class="tl-track">${grid}${rows}${nowLine}</div>
+    <div class="tl-axis">${axis}</div>
+    ${clear ? `<p class="tl-clear">${clear}</p>` : ""}
+  </div>`;
+}
+
 function berthText(v) {
   return v.berths.length ? v.berths.join(" → ") : "";
 }
@@ -103,7 +208,7 @@ function shipLine(v, key) {
   else if (dKey === key) t = `alongside, leaves ${fmtTime(d)}`;
   else t = "alongside all day";
   const berth = berthText(v);
-  return `<p class="ship"><span class="name">${esc(v.vessel)}</span><br>
+  return `<p class="ship"><span class="name">${vesselLink(v)}</span><br>
     <span class="meta">${t}${berth ? " · " + esc(berth) : ""}${v.from ? ` · from ${esc(v.from)}` : ""}${v.to ? ` to ${esc(v.to)}` : ""}</span></p>`;
 }
 
@@ -127,23 +232,23 @@ function render(data) {
   if (nowIn.length) {
     cls = "yes"; answer = "YES.";
     detail = nowIn.length === 1
-      ? `<b>${esc(nowIn[0].vessel)}</b> is in port${nowIn[0].depart ? ` until ${fmtTime(nowIn[0].depart)}${dayKey(nowIn[0].depart) !== todayKey ? " " + fmtDay(nowIn[0].depart) : ""}` : ""}.`
-      : `<b>${nowIn.length} ships</b> are in port: ${nowIn.map(v => esc(v.vessel)).join(" and ")}.`;
-    if (laterToday.length) sub = `${laterToday.map(v => esc(v.vessel)).join(", ")} also due later today.`;
+      ? `<b>${vesselLink(nowIn[0])}</b> is in port${nowIn[0].depart ? ` until ${fmtTime(nowIn[0].depart)}${dayKey(nowIn[0].depart) !== todayKey ? " " + fmtDay(nowIn[0].depart) : ""}` : ""}.`
+      : `<b>${nowIn.length} ships</b> are in port: ${nowIn.map(vesselLink).join(" and ")}.`;
+    if (laterToday.length) sub = `${laterToday.map(vesselLink).join(", ")} also due later today.`;
   } else if (laterToday.length) {
     cls = "later"; answer = "SOON.";
     const n = laterToday[0];
-    detail = `Not yet, but <b>${esc(n.vessel)}</b> arrives at ${fmtTime(n.arrive)} today.`;
+    detail = `Not yet, but <b>${vesselLink(n)}</b> arrives at ${fmtTime(n.arrive)} today.`;
     if (laterToday.length > 1) sub = `${plural(laterToday.length, "ship")} due today.`;
   } else {
     cls = "no"; answer = "NO.";
-    if (goneToday.length) detail = `${goneToday.map(v => esc(v.vessel)).join(" and ")} left earlier today. The harbour's clear.`;
+    if (goneToday.length) detail = `${goneToday.map(vesselLink).join(" and ")} left earlier today. The harbour's clear.`;
     else detail = "No cruise ships in port today.";
     const next = visits.find(v => v.arrive > NOW);
     if (next) {
       const days = Math.round((new Date(dayKey(next.arrive)) - new Date(todayKey)) / 864e5);
       const when = days === 1 ? "tomorrow" : `${fmtDay(next.arrive)} ${fmtDate(next.arrive)}`;
-      sub = `Next up: ${esc(next.vessel)}, ${when} at ${fmtTime(next.arrive)}.`;
+      sub = `Next up: ${vesselLink(next)}, ${when} at ${fmtTime(next.arrive)}.`;
     } else {
       sub = "Nothing else on the schedule right now.";
     }
@@ -153,6 +258,7 @@ function render(data) {
   $("answer").textContent = answer;
   $("detail").innerHTML = detail;
   $("sub").innerHTML = sub;
+  $("today").innerHTML = timeline(today, todayKey, { big: true, now: NOW });
   document.title = `${answer.replace(".", "")} — Is there a cruise ship in Dunedin?`;
 
   // Next 7 days (starting tomorrow).
@@ -165,7 +271,7 @@ function render(data) {
     const label = i === 1 ? "Tomorrow" : fmtDay(d);
     rows.push(`<li class="day ${ships.length ? "" : "clear"}">
       <div class="when">${label}${ships.length >= 2 ? '<span class="flag">busy</span>' : ""}<small>${fmtDate(d)}</small></div>
-      <div class="ships">${ships.length ? ships.map(v => shipLine(v, key)).join("") : "No ships"}</div>
+      <div class="ships">${ships.length ? ships.map(v => shipLine(v, key)).join("") + timeline(ships, key) : "No ships"}</div>
     </li>`);
   }
   $("days").innerHTML = rows.join("");
