@@ -10,7 +10,7 @@ A one-question website. Load it, get **YES**, **SOON** or **NO**, plus a heads-u
 
 ## Setup
 
-Live at https://isthereacruiseshipindunedin.github.io/isthere/
+Live at https://isthereacruiseshipindunedin.github.io/
 
 1. Settings → Pages → deploy from branch `main`, folder `/`.
 2. Settings → Actions → General → Workflow permissions → "Read and write".
