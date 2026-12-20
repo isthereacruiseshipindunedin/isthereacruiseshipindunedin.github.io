@@ -1,19 +1,7 @@
 {
  "source": "https://www.portotago.co.nz/marine-and-shipping/shipping-schedule/cruise-ships",
- "updated": "2026-12-14T05:09:04+00:00",
+ "updated": "2026-12-20T18:34:56+00:00",
  "visits": [
-  {
-   "vessel": "Royal Princess",
-   "imo": "9584712",
-   "arrive": "2026-12-14T00:00:00+13:00",
-   "depart": "2026-12-14T19:00:00+13:00",
-   "berths": [
-    "Beach Street"
-   ],
-   "from": "Lyttelton",
-   "to": "Fiordland",
-   "arriveKnown": false
-  },
   {
    "vessel": "Silver Moon",
    "imo": "9838618",
@@ -29,7 +17,7 @@
   {
    "vessel": "Azamara Pursuit",
    "imo": "9210220",
-   "arrive": "2026-12-24T07:00:00+13:00",
+   "arrive": "2026-12-24T07:30:00+13:00",
    "depart": "2026-12-24T16:00:00+13:00",
    "berths": [
     "Beach Street"
@@ -41,7 +29,7 @@
   {
    "vessel": "Celebrity Edge",
    "imo": "9812705",
-   "arrive": "2026-12-26T07:30:00+13:00",
+   "arrive": "2026-12-26T08:00:00+13:00",
    "depart": "2026-12-26T18:00:00+13:00",
    "berths": [
     "Beach Street"
@@ -375,18 +363,6 @@
    ],
    "from": "Lyttelton",
    "to": "Fiordland",
-   "arriveKnown": true
-  },
-  {
-   "vessel": "Asuka II",
-   "imo": "8806204",
-   "arrive": "2027-02-05T07:00:00+13:00",
-   "depart": "2027-02-05T17:00:00+13:00",
-   "berths": [
-    "Beach Street"
-   ],
-   "from": "Fiordland",
-   "to": "Lyttelton",
    "arriveKnown": true
   },
   {

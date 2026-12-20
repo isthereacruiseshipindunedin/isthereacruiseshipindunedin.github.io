@@ -1,10 +1,9 @@
 ﻿Date,Vessel,IMO_No,Agent1,Move,Berth,Time,FromPort,ToPort,Trade
-14 Dec 26,Royal Princess,9584712,ISS,Departure,Beach Street,19:00,Lyttelton,Fiordland,CRUISE
 23 Dec 26,Silver Moon,9838618,ISS,Arrival,Beach Street,08:00,Lyttelton,Bluff,CRUISE
 23 Dec 26,Silver Moon,9838618,ISS,Departure,Beach Street,18:00,Lyttelton,Bluff,CRUISE
-24 Dec 26,Azamara Pursuit,9210220,ISS,Arrival,Beach Street,07:00,Lyttelton,Fiordland,CRUISE
+24 Dec 26,Azamara Pursuit,9210220,ISS,Arrival,Beach Street,07:30,Lyttelton,Fiordland,CRUISE
 24 Dec 26,Azamara Pursuit,9210220,ISS,Departure,Beach Street,16:00,Lyttelton,Fiordland,CRUISE
-26 Dec 26,Celebrity Edge,9812705,ISS,Arrival,Beach Street,07:30,Fiordland,Lyttelton,CRUISE
+26 Dec 26,Celebrity Edge,9812705,ISS,Arrival,Beach Street,08:00,Fiordland,Lyttelton,CRUISE
 26 Dec 26,Celebrity Edge,9812705,ISS,Departure,Beach Street,18:00,Fiordland,Lyttelton,CRUISE
 27 Dec 26,Le Soleal,9641675,ISS,Arrival,Oil Jetty,18:30,Cairns,Stewart Island,CRUISE
 28 Dec 26,Le Soleal,9641675,ISS,Shift,T/U Berth,06:00,Cairns,Stewart Island,CRUISE
@@ -63,8 +62,6 @@
 1 Feb 27,Norwegian Spirit,9141065,ISS,Departure,Beach Street,18:00,Fiordland,Lyttelton,CRUISE
 2 Feb 27,Celebrity Edge,9812705,ISS,Arrival,Beach Street,06:30,Lyttelton,Fiordland,CRUISE
 2 Feb 27,Celebrity Edge,9812705,ISS,Departure,Beach Street,17:00,Lyttelton,Fiordland,CRUISE
-5 Feb 27,Asuka II,8806204,WILH,Arrival,Beach Street,07:00,Fiordland,Lyttelton,CRUISE
-5 Feb 27,Asuka II,8806204,WILH,Departure,Beach Street,17:00,Fiordland,Lyttelton,CRUISE
 6 Feb 27,Silver Moon,9838618,ISS,Arrival,C/T,08:00,Wellington,Hobart,CRUISE
 6 Feb 27,Viking Venus,9833175,WILH,Arrival,Beach Street,08:00,Lyttelton,Hobart,CRUISE
 6 Feb 27,Silver Moon,9838618,ISS,Departure,C/T,18:00,Wellington,Hobart,CRUISE
