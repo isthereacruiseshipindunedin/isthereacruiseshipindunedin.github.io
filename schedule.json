@@ -1,61 +1,24 @@
 {
  "source": "https://www.portotago.co.nz/marine-and-shipping/shipping-schedule/cruise-ships",
- "updated": "2026-12-20T18:34:56+00:00",
+ "updated": "2026-12-27T18:56:53+00:00",
  "visits": [
-  {
-   "vessel": "Silver Moon",
-   "imo": "9838618",
-   "arrive": "2026-12-23T08:00:00+13:00",
-   "depart": "2026-12-23T18:00:00+13:00",
-   "berths": [
-    "Beach Street"
-   ],
-   "from": "Lyttelton",
-   "to": "Bluff",
-   "arriveKnown": true
-  },
-  {
-   "vessel": "Azamara Pursuit",
-   "imo": "9210220",
-   "arrive": "2026-12-24T07:30:00+13:00",
-   "depart": "2026-12-24T16:00:00+13:00",
-   "berths": [
-    "Beach Street"
-   ],
-   "from": "Lyttelton",
-   "to": "Fiordland",
-   "arriveKnown": true
-  },
-  {
-   "vessel": "Celebrity Edge",
-   "imo": "9812705",
-   "arrive": "2026-12-26T08:00:00+13:00",
-   "depart": "2026-12-26T18:00:00+13:00",
-   "berths": [
-    "Beach Street"
-   ],
-   "from": "Fiordland",
-   "to": "Lyttelton",
-   "arriveKnown": true
-  },
   {
    "vessel": "Le Soleal",
    "imo": "9641675",
-   "arrive": "2026-12-27T18:30:00+13:00",
+   "arrive": "2026-12-28T00:00:00+13:00",
    "depart": "2026-12-28T19:00:00+13:00",
    "berths": [
-    "Oil Jetty",
     "T/U Berth"
    ],
    "from": "Cairns",
    "to": "Stewart Island",
-   "arriveKnown": true
+   "arriveKnown": false
   },
   {
    "vessel": "Viking Venus",
    "imo": "9833175",
    "arrive": "2026-12-28T09:00:00+13:00",
-   "depart": "2026-12-28T18:00:00+13:00",
+   "depart": "2026-12-28T17:30:00+13:00",
    "berths": [
     "Beach Street"
    ],
@@ -90,7 +53,7 @@
   {
    "vessel": "Royal Princess",
    "imo": "9584712",
-   "arrive": "2026-12-31T12:30:00+13:00",
+   "arrive": "2026-12-31T12:15:00+13:00",
    "depart": "2026-12-31T20:00:00+13:00",
    "berths": [
     "Beach Street"
@@ -126,13 +89,26 @@
   {
    "vessel": "Seven Seas Explorer",
    "imo": "9703150",
-   "arrive": "2027-01-07T08:30:00+13:00",
+   "arrive": "2027-01-07T09:00:00+13:00",
    "depart": "2027-01-07T19:00:00+13:00",
    "berths": [
-    "Beach Street"
+    "C/T"
    ],
    "from": "Fiordland",
    "to": "Lyttelton",
+   "arriveKnown": true
+  },
+  {
+   "vessel": "Greg Mortimer",
+   "imo": "9834648",
+   "arrive": "2027-01-07T20:00:00+13:00",
+   "depart": "2027-01-08T18:00:00+13:00",
+   "berths": [
+    "Oil Jetty",
+    "T/U Berth"
+   ],
+   "from": "Sea",
+   "to": "Sea",
    "arriveKnown": true
   },
   {
@@ -148,24 +124,12 @@
    "arriveKnown": true
   },
   {
-   "vessel": "Greg Mortimer",
-   "imo": "9834648",
-   "arrive": "2027-01-08T08:00:00+13:00",
-   "depart": "2027-01-08T18:00:00+13:00",
-   "berths": [
-    "T/U Berth"
-   ],
-   "from": "Sea",
-   "to": "NZ Subantarctic",
-   "arriveKnown": true
-  },
-  {
    "vessel": "Viking Venus",
    "imo": "9833175",
    "arrive": "2027-01-09T08:30:00+13:00",
    "depart": "2027-01-09T18:00:00+13:00",
    "berths": [
-    "Beach Street"
+    "C/T"
    ],
    "from": "Lyttelton",
    "to": "Hobart",
