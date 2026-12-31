@@ -1,14 +1,6 @@
 ﻿Date,Vessel,IMO_No,Agent1,Move,Berth,Time,FromPort,ToPort,Trade
-28 Dec 26,Viking Venus,9833175,WILH,Arrival,Beach Street,09:00,Hobart,Lyttelton,CRUISE
-28 Dec 26,Viking Venus,9833175,WILH,Departure,Beach Street,17:30,Hobart,Lyttelton,CRUISE
-28 Dec 26,Le Soleal,9641675,ISS,Departure,T/U Berth,19:00,Cairns,Stewart Island,CRUISE
-30 Dec 26,Coral Adventurer,9838644,ISS,Arrival,T/U Berth,07:00,Stewart Island,Akaroa,CRUISE
-30 Dec 26,Norwegian Spirit,9141065,ISS,Arrival,Beach Street,09:00,Fiordland,Timaru,CRUISE
-30 Dec 26,Coral Adventurer,9838644,ISS,Departure,T/U Berth,16:00,Stewart Island,Akaroa,CRUISE
-30 Dec 26,Norwegian Spirit,9141065,ISS,Departure,Beach Street,17:00,Fiordland,Timaru,CRUISE
-31 Dec 26,Royal Princess,9584712,ISS,Arrival,Beach Street,12:15,Lyttelton,Fiordland,CRUISE
-31 Dec 26,Royal Princess,9584712,ISS,Departure,Beach Street,20:00,Lyttelton,Fiordland,CRUISE
-1 Jan 27,Grand Princess,9104005,ISS,Arrival,Beach Street,07:00,Napier,Fiordland,CRUISE
+31 Dec 26,Royal Princess,9584712,ISS,Departure,Beach Street,20:30,Lyttelton,Fiordland,CRUISE
+1 Jan 27,Grand Princess,9104005,ISS,Arrival,Beach Street,06:30,Napier,Fiordland,CRUISE
 1 Jan 27,Grand Princess,9104005,ISS,Departure,Beach Street,17:00,Napier,Fiordland,CRUISE
 2 Jan 27,Anthem of the Seas,9656101,ISS,Arrival,Beach Street,06:45,Lyttelton,Fiordland,CRUISE
 2 Jan 27,Anthem of the Seas,9656101,ISS,Departure,Beach Street,18:00,Lyttelton,Fiordland,CRUISE
@@ -26,8 +18,8 @@
 11 Jan 27,Noordam,9230115,ISS,Arrival,Beach Street,07:00,Fiordland,Lyttelton,CRUISE
 11 Jan 27,Noordam,9230115,ISS,Departure,Beach Street,18:00,Fiordland,Lyttelton,CRUISE
 11 Jan 27,Le Soleal,9641675,ISS,Departure,T/U Berth,19:00,NZ Subantarctic ,Stewart Island,CRUISE
-12 Jan 27,Azamara Pursuit,9210220,ISS,Arrival,Beach Street,07:00,Fiordland,Lyttelton,CRUISE
-12 Jan 27,Azamara Pursuit,9210220,ISS,Departure,Beach Street,18:00,Fiordland,Lyttelton,CRUISE
+12 Jan 27,Azamara Pursuit,9210220,ISS,Arrival,Beach Street,13:00,Fiordland,Lyttelton,CRUISE
+12 Jan 27,Azamara Pursuit,9210220,ISS,Departure,Beach Street,19:00,Fiordland,Lyttelton,CRUISE
 18 Jan 27,Celebrity Edge,9812705,ISS,Arrival,Beach Street,07:00,Fiordland,Wellington,CRUISE
 18 Jan 27,Celebrity Edge,9812705,ISS,Departure,Beach Street,16:00,Fiordland,Wellington,CRUISE
 19 Jan 27,Viking Orion,9796250,WILH,Arrival,Beach Street,09:00,Hobart,Lyttelton,CRUISE
